@@ -150,8 +150,23 @@
 
 # print(Add(number))
 
-def student_info(**student):
-    for k,v in student.items():
-        return k
+# def student_info(**student):
+#     for k,v in student.items():
+#         return k
 
-print(student_info(name="john",age=20,gender="others",department="Data Analysis",matric_num=20260081))
+# print(student_info(name="john",age=20,gender="others",department="Data Analysis",matric_num=20260081))
+
+
+# list_num = [10,20,30,40]
+# new_list = []
+# square = lambda num: num**2
+# for a in list_num:
+#     n=square(a)
+#     new_list.append(n)
+
+# print(new_list)
+
+#Filter function
+numbers = [1,2,3,4,6,45,79,99,100]
+even = list(filter(lambda x: x%2==0, numbers))
+print(even)
